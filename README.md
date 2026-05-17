@@ -67,6 +67,8 @@ cp .env.example .env
 GEMINI_API_KEY=your_api_key_here
 ```
 
+**Note**: The `LexGuard-SKILL.md` file is included in the backend directory. If you move it, set `SKILL_FILE_PATH` in `.env` to point to its location.
+
 ### Running the Server
 
 Development mode:
